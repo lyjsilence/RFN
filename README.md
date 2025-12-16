@@ -56,3 +56,16 @@ Train the NASDAQ experiment
 python3 NASDAQ.py -model_name RFN --marginal GRUODE --num_exp 5 
 ```
 
+### Citation
+```
+@article{li2025probabilistic,
+  title={Probabilistic Learning of Multivariate Time Series With Temporal Irregularity},
+  author={Li, Yijun and Leung, Cheuk Hang and Wu, Qi},
+  journal={IEEE Transactions on Knowledge and Data Engineering},
+  volume={37},
+  number={5},
+  pages={2874--2887},
+  year={2025},
+  publisher={IEEE}
+}
+```
